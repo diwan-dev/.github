@@ -29,5 +29,5 @@ All Java packages are published under the groupId `org.aristonis`. Java 17+, no 
 
 ### 🔗 Links
 
-- 📖 Docs: [Diwan Database](https://aristonis.org/open-source/diwan-database/docs/main/home)
+- 📖 Docs: [Diwan Database](https://aristonis.org/open-source/diwan-database/docs/main/home) · source in [diwan-docs](https://github.com/diwan-dev/diwan-docs)
 - 🐞 Bugs and ideas: open an issue in the package's repository

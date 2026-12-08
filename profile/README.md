@@ -12,6 +12,11 @@ An operation that was not in the diwan did not exist.
 Diwan libraries play that role in your app. Database work, collections and shared contracts go
 through Diwan, and each operation is logged, checked and has a status.
 
+### 🏛️ An Aristonis project
+
+Diwan is a project of [Aristonis](https://github.com/aristonis) ([aristonis.org](https://aristonis.org)).
+It has its own organization only to keep all related Diwan projects in one place.
+
 ### 📦 Packages
 
 | Package | What it is | Status |
@@ -25,5 +30,4 @@ All Java packages are published under the groupId `org.aristonis`. Java 17+, no 
 ### 🔗 Links
 
 - 📖 Docs: [Diwan Database](https://aristonis.org/open-source/diwan-database/docs/main/home)
-- 🏛️ Maintained by [Aristonis](https://github.com/aristonis) · [aristonis.org](https://aristonis.org)
 - 🐞 Bugs and ideas: open an issue in the package's repository

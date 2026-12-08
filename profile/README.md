@@ -5,10 +5,9 @@
 
 ### 📜 The name
 
-In Arab government and company work, the **Diwan office** (ديوان الصادر والوارد) is where every
-operation between departments is registered. A department does not go to another department
-directly. It goes to the Diwan, which knows what each operation is, its status, when it was
-registered and where it is now. An operation that is not registered in the Diwan does not exist.
+**Diwan** (ديوان) is an old name for a register, and for the office that kept it. Every operation
+was written into the diwan: what it was, when it was registered, its status and where it was now.
+An operation that was not in the diwan did not exist.
 
 Diwan libraries play that role in your app. Database work, collections and shared contracts go
 through Diwan, and each operation is logged, checked and has a status.

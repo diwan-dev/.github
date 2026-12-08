@@ -22,8 +22,8 @@ It has its own organization only to keep all related Diwan projects in one place
 | Package | What it is | Status |
 |---|---|---|
 | [diwan-database](https://github.com/diwan-dev/diwan-database) | Database layer for Java: connections, nested transactions, schema and query builders, migrations, models with relations. SQLite, PostgreSQL, Android. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-database?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-database) |
-| diwan-collections | Read-only sequences that turn into plain JDK collections. | in progress |
-| diwan-contracts | Shared interfaces the Diwan libraries implement and accept. | in progress |
+| [diwan-collections](https://github.com/diwan-dev/diwan-collections) | Read-only sequences that turn into plain JDK collections. | in progress |
+| [diwan-contracts](https://github.com/diwan-dev/diwan-contracts) | Shared interfaces the Diwan libraries implement and accept. | in progress |
 
 All Java packages are published under the groupId `org.aristonis`. Java 17+, no runtime dependency.
 

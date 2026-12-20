@@ -21,9 +21,9 @@ It has its own organization only to keep all related Diwan projects in one place
 
 | Package | What it is | Status |
 |---|---|---|
-| [diwan-database](https://github.com/diwan-dev/diwan-database) | Database layer for Java: connections, nested transactions, schema and query builders, migrations, models with relations. SQLite, PostgreSQL, Android. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-database?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-database) |
-| [diwan-collections](https://github.com/diwan-dev/diwan-collections) | Read-only sequences that turn into plain JDK collections. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-collections?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-collections) |
 | [diwan-contracts](https://github.com/diwan-dev/diwan-contracts) | Shared interfaces the Diwan libraries implement and accept. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-contracts?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-contracts) |
+| [diwan-collections](https://github.com/diwan-dev/diwan-collections) | Read-only sequences that turn into plain JDK collections. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-collections?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-collections) |
+| [diwan-database](https://github.com/diwan-dev/diwan-database) | Database layer for Java: connections, nested transactions, schema and query builders, migrations, models with relations. SQLite, PostgreSQL, Android. | [![Maven Central](https://img.shields.io/maven-central/v/org.aristonis/diwan-database?label=Maven%20Central)](https://central.sonatype.com/artifact/org.aristonis/diwan-database) |
 | [diwan-config](https://github.com/diwan-dev/diwan-config) | Config sources that every Diwan package reads its settings through. | in progress |
 | [diwan-validation](https://github.com/diwan-dev/diwan-validation) | Input validation with typed rules and structured errors. | in progress |
 | diwan-console | Commands for Java apps: arguments, options and output. | planned |
